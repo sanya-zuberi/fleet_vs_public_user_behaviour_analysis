@@ -1,0 +1,12 @@
+measure,test,p_value,significant_at_5%
+Charger type,Chi-square,0.8987077562136249,False
+Payment method,Chi-square,0.4824283937902146,False
+Region,Chi-square,0.05920952533402974,False
+Hour of day,Chi-square,0.7504434172103599,False
+Day of week,Chi-square,0.08733386910594029,False
+Peak / shoulder / off-peak,Chi-square,0.12186481949752512,False
+Year,Chi-square,0.3931934716622514,False
+Energy per session,Kruskal-Wallis,0.5190981318028733,False
+Spend per session,Kruskal-Wallis,0.33180107538338016,False
+Session length,Kruskal-Wallis,0.9134555344427586,False
+Price per kWh,Kruskal-Wallis,0.49713545827943695,False

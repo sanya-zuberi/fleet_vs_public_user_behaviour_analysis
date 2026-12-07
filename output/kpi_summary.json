@@ -1,0 +1,15 @@
+{
+  "sessions": 294024,
+  "customers": 8000,
+  "total_revenue": 8171100.12,
+  "revenue_share_%": {
+    "fleet": 25.11,
+    "public": 25.1,
+    "taxi": 24.88,
+    "delivery": 24.92
+  },
+  "tests_run": 11,
+  "tests_significant_5pct": 0,
+  "top10pct_customers_revenue_share_%": 46.5,
+  "heavy_customer_revenue_share_%": 77.3
+}
